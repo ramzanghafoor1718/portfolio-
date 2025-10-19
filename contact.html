@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website - Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Portfolio</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="page-section">
+            <h2>Contact Information</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <img src="3.png" alt="Email">
+                    <div class="card-content">
+                        <h3>Email</h3>
+                        <p>Reach out at ramzanghafoor1718@gmail.com for inquiries.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="2.png" alt="Phone">
+                    <div class="card-content">
+                        <h3>Phone</h3>
+                        <p>Call us at (+92 03038932018) for direct support.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="1.png" alt="Office">
+                    <div class="card-content">
+                        <h3>Office</h3>
+                        <p>Visit us at 123 Main St, Suite 100, City, Country.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://picsum.photos/300/200?grayscale&random=68" alt="Support">
+                    <div class="card-content">
+                        <h3>Support</h3>
+                        <p>24/7 support via our online helpdesk.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="page-section">
+            <h2>Social Media</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <img src="4.png" alt="LinkedIn">
+                    <div class="card-content">
+                        <h3>LinkedIn</h3>
+                        <p>Connect on LinkedIn for professional updates.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="5.png" alt="Twitter">
+                    <div class="card-content">
+                        <h3>Twitter</h3>
+                        <p>Follow us on Twitter for quick updates.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="6.png" alt="Instagram">
+                    <div class="card-content">
+                        <h3>Instagram</h3>
+                        <p>See our latest projects on Instagram.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="7.png" alt="GitHub">
+                    <div class="card-content">
+                        <h3>GitHub</h3>
+                        <p>Explore our open-source projects on GitHub.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="page-section">
+            <h2>Get in Touch</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <img src="9.png" alt="Contact Form">
+                    <div class="card-content">
+                        <h3>Contact Form</h3>
+                        <p>Fill out our online form to get started.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="8.png" alt="Live Chat">
+                    <div class="card-content">
+                        <h3>Live Chat</h3>
+                        <p>Chat with us directly on our website.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://picsum.photos/300/200?grayscale&random=75" alt="Schedule Call">
+                    <div class="card-content">
+                        <h3>Schedule a Call</h3>
+                        <p>Book a consultation via our calendar tool.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://picsum.photos/300/200?grayscale&random=76" alt="FAQ">
+                    <div class="card-content">
+                        <h3>FAQ</h3>
+                        <p>Check our FAQ for quick answers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="page-section">
+            <h2>Additional Details</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <img src="10.png" alt="Office Hours">
+                    <div class="card-content">
+                        <h3>Office Hours</h3>
+                        <p>Available Monday–Friday, 9 AM–5 PM.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="11.png" alt="Locations">
+                    <div class="card-content">
+                        <h3>Locations</h3>
+                        <p>Office in karachi, pakistan, and china
+                            .</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://picsum.photos/300/200?grayscale&random=79" alt="Response Time">
+                    <div class="card-content">
+                        <h3>Response Time</h3>
+                        <p>We reply to inquiries within 24 hours.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://picsum.photos/300/200?grayscale&random=80" alt="Partnerships">
+                    <div class="card-content">
+                        <h3>Partnerships</h3>
+                        <p>Collaborate with us for joint ventures.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Portfolio Website. All rights reserved.</p>
+    </footer>
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
